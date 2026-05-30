@@ -12,7 +12,8 @@ coverage/
 AGENT.md
 AGENTS.md
 CLAUDE.md
-docs/
+docs/*
+!docs/product-brief-and-agent-team.md
 
 apps/api/data/*.json
 !apps/api/data/.gitkeep
